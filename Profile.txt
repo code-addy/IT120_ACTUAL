@@ -5,4 +5,10 @@ Gender: Male
 Age: 20
 Birthday: October 30, 2004
 Contacts: 09920276033
+Birth of Place: Butuan City, Agusan Del Norte
+Religion: Roman Catholic
+Father's Name: Love C. Auguis
+Occupation: Farner
+Mother's Name: Nobelyn Auguis
+Occupation: Farmer
 
