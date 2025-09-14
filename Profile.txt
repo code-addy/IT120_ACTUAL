@@ -1,0 +1,8 @@
+FirstName: Dale Adrian
+MiddleName: B.	
+LastName: Auguis
+Gender: Male
+Age: 20
+Birthday: October 30, 2004
+Contacts: 09920276033
+
